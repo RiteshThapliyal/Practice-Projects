@@ -1,0 +1,90 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+/* ---- styling ---- */
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aquamarine;
+    /* overflow: hidden; */
+}
+
+.main{
+    height: 400px;
+    width: 320px;
+    background-color: #fff;
+    border-radius: 10px;
+    /* overflow: hidden; */
+    padding: 10px;
+}
+
+.main #model_photo{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    /* padding-top: 10px; */
+    border-radius: 5px;
+    object-position: center;
+    /* overflow: hidden; */
+    /* transition: all ease .6s; */
+}
+
+/* #model_photo:hover{
+    scale: 1.5;
+} */
+
+#model_name{
+    text-align: center;
+    margin-top: 8px;
+}
+
+#identity{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 15px;
+    color: red;
+}
+
+#add{
+    color: black;
+    padding: 10px 15px;
+    background-color: rgb(145, 244, 145);
+    font-size: 12px;
+    font-weight: 800;
+    border: none;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-left: 20%;
+    margin-right: 5px;
+    /* transition: all ease .6s; */
+}
+
+/* #add:hover{
+    scale: .8;
+} */
+
+#remove{
+    padding: 10px 15px;
+    background-color: rgb(246, 135, 135);
+    font-size: 12px;
+    font-weight: 800;
+    border: none;
+    border-radius: 10px;
+    margin-left: 5px;
+    /* transition: all ease .6s; */
+}
+
+/* #remove:hover{
+    scale: .8;
+} */

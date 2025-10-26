@@ -1,0 +1,332 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.topOf{
+    height: 40px;
+    background-color: #1d75de;
+}
+
+.navbar{
+    height: 70px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+
+.spotifylogo{
+    background-image: url("spotify logo.png");
+    background-size: 8rem;
+    background-size: cover;
+    height: 50px;
+    width: 166px;
+    margin-left: 100px;
+}
+
+.nav-options{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.nav-options h5{
+    margin-left: 44px;
+}
+
+.log{
+    margin-right: 44px;
+}
+
+.nav-options h5 a{
+    color: white;
+    text-decoration: none;
+}
+
+/* --------------------------- */
+
+/* background image */
+
+.backgroundImage{
+    background-image: url("background_edited.jpg");
+    background-size: cover;
+    height: 643px;
+}
+
+.phoneOnBackground{
+    background-image: url("phonebody.png");
+    background-size: cover;
+    height: 500px;
+}
+
+.text_play h1{
+    color: white;
+    font-size: 3rem;
+    margin-left: 50%;
+    padding-top: 222px;
+    font-stretch: semi-expanded;
+}
+
+.text_play p{
+    color: white;
+    font-size: 3.5rem;
+    margin-left: 50%;
+    padding-top: 8px;
+}
+
+.text_play button{
+    margin-left: 50%;
+    padding: 14px;
+    border-radius: 22px;
+    margin-top: 22px;
+    background-color: white;
+    padding-left: 26px;
+    padding-right: 26px;
+}
+
+.text_play button:hover{
+    font-size: 12px;
+}
+
+/* ------------------------------ */
+
+.whySpotify{
+    height: 520px;
+}
+
+.whySpotify h1{
+    text-align: center;
+    margin-top: 58px;
+}
+
+.playlogo{
+    background-image: url("playbutton.png");
+    background-size: cover;
+    height: 145px;
+    width: 145px;
+    /* background-color: white; */
+    /* margin-bottom: 50p; */
+}
+
+.playlistlogo{
+    background-image: url("playlistbutton.png");
+    background-size: cover;
+    height: 145px;
+    width: 145px;
+}
+
+.lovelogo{
+    background-image: url("lovebutton.jpeg");
+    background-size: cover;
+    height: 145px;
+    width: 145px;
+}
+
+.currentlogo{
+    background-image: url("currentlogo.jpeg");
+    background-size: cover;
+    height: 145px;
+    width: 145px;
+}
+
+.logos{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 78px;
+}
+
+.logosHeading{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+
+.logoText1{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15px;
+}
+
+.logosText2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5px;
+}
+
+.logosText3{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5px;
+}
+
+/* ----------Text design----------- */
+
+.play{
+    font-size: 1.5rem;
+    margin-left: -24px;
+}
+
+.playlist{
+    font-size: 1.5rem;
+    margin-left: -40px;
+    padding-left: -34px;
+}
+
+.make{
+    font-size: 1.5rem;
+    margin-left: -13px;
+}
+
+.save{
+    font-size: 1.5rem;
+    margin-right: -24px;
+}
+
+.listen{
+    margin-left: -26px;
+}
+
+.wewill{
+    margin-left: -46px;
+    margin-right: -36px;
+}
+
+.pod{
+    margin-left: -375px;
+}
+
+.expect{
+    margin-left: -300px;
+}
+
+.setting{
+    margin-right: -362px;
+}
+
+/* ---------------------------- */
+
+.noCredit{
+    background-image: url("background.jpeg");
+    background-size: cover;
+    height: 400px;
+}
+
+.itsFree_h1{
+    color: white;
+    text-align: center;
+    padding-top: 152px;
+    font-size: 2.5rem;
+}
+
+.required_card{
+    color: white;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+/* -----------Questions------------------- */
+
+.question{
+    height: 500px;
+}
+
+.question h1{
+    text-align: center;
+    margin-top: 66px;
+}
+
+.question p{
+    margin-left: 152px;
+    margin-top: 68px;
+    margin-bottom: 68px;
+}
+
+.question p a{
+    color: black;
+}
+
+/* --------last background------------ */
+
+.lastBackground{
+    background-image: url("background.jpeg");
+    background-size: cover;
+    height: 400px;
+}
+
+.ready h1{
+    color: white;
+    font-weight: 900;
+    font-size: 4rem;
+    text-align: center;
+    padding-top: 114px;
+    padding-bottom: 30px;
+}
+
+.ready button{
+    padding: 14px;
+    border-radius: 22px;
+    background-color: white;
+    margin-left: 44%;
+    padding-left: 26px;
+    padding-right: 26px;
+}
+
+.ready button:hover{
+    font-size: 12px;
+}
+
+/* -------footer------------------------- */
+
+.footerData{
+    height: 500px;
+    background-color: black;
+}
+
+.footerTags h4{
+    color: white;
+    font-size: 1.2rem;
+    padding-bottom: 28px;
+}
+
+.footerTags h6{
+    color: white;
+    font-size: 0.9rem;
+    padding-bottom: 28px;
+}
+
+.logospotifyfooter{
+    background-image: url("spotify logo.png");
+    background-size: 8rem;
+    background-size: cover;
+    height: 50px;
+    width: 166px;
+}
+
+.footerTags{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 85px;
+}
+
+/* ----------------------------------- */
+
+.policies p{
+    color: white;
+    padding-right: 38px;
+    padding-top: 32px;
+}
+
+.policies{
+    display: flex;
+}
+
+.policies_legal{
+    padding-left: 130px;
+}
+
+
+/* ---------finally completed------------- */
